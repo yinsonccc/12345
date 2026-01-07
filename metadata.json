@@ -1,0 +1,7 @@
+{
+  "name": "Gemini 3",
+  "description": "一个高性能、可嵌入的网页应用，用于与 Gemini 3 模型交互。支持流式响应、Markdown 渲染，以及针对各种平台集成的响应式设计。",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
